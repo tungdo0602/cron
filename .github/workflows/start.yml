@@ -1,5 +1,5 @@
 
-name: buy
+name: start
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ permissions:
   contents: read
 
 jobs:
-  buy:
+  start:
     runs-on: ubuntu-latest
     timeout-minutes: 1
 
@@ -19,7 +19,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RNGIDLE_COOKIE: ${{ secrets.RNGIDLE_COOKIE }}
-          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: |
           chmod +x bin/cronjob
           ./bin/cronjob
