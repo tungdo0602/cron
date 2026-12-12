@@ -43,7 +43,7 @@
     "category_prism": true,
     "category_repeat": false,
     "category_round": false,
-    "category_sequence": true,
+    "category_sequence": false,
     "category_series": true,
     "category_shape": true,
     "category_size": true,
