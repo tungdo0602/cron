@@ -28,7 +28,7 @@
   ],
   "items": {
     "bitflip": false,
-    "category_constant": false,
+    "category_constant": true,
     "category_decimal": true,
     "category_digits": false,
     "category_element": true,
